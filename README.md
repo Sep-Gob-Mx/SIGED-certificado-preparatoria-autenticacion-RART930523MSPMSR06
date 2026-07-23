@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-RART930523MSPMSR06
+RART930523MSPMSR06
